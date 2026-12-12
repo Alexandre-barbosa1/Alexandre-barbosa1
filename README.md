@@ -1,92 +1,94 @@
 
 <div align="center">
 
-# `>_ Alexandre Barbosa`
+# Alexandre Barbosa
 
-### `Initializing developer profile...`
+**Estudante de Sistemas de Informação | Instituto Federal de Sergipe (IFS)**
 
-**Estudante de Sistemas de Informação | IFS**
-
-Explorando o universo da tecnologia, da arquitetura de sistemas à infraestrutura e segurança.
-
-![Profile Views](https://komarev.com/ghpvc/?username=Alexandre-barbosa1&color=00ff41&style=flat-square&label=PROFILE+VIEWS)
+Desenvolvimento de software, arquitetura de sistemas, infraestrutura e segurança.
 
 </div>
 
 ---
 
-### `01 // ABOUT ME`
+## Sobre mim
 
-```bash
-$ whoami
-Alexandre Barbosa
-$ cat interests.txt
-- Backend Development
-- Software Architecture
-- Distributed Systems
-- Infrastructure & Cybersecurity
-- Databases
-```
+Atualmente, curso Sistemas de Informação no Instituto Federal de Sergipe (IFS).
 
-Atualmente, estudo Sistemas de Informação no Instituto Federal de Sergipe (IFS), buscando compreender como sistemas são projetados, construídos, conectados e protegidos.
+Tenho interesse em desenvolvimento backend, arquitetura de software, sistemas distribuídos, infraestrutura e segurança da informação.
 
-Gosto de explorar conceitos além do código: infraestrutura, comunicação entre sistemas, arquitetura e engenharia de software.
+Gosto de entender como as aplicações funcionam por trás do código, desde a comunicação entre serviços até a infraestrutura que mantém os sistemas funcionando.
+
+Estou sempre buscando aprender novas tecnologias e aprofundar meus conhecimentos em engenharia de software.
 
 ---
 
-### `02 // TECH STACK`
+## Tecnologias
 
-**Languages & Backend**
+**Linguagens de programação**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,js" />
+  <img src="https://skillicons.dev/icons?i=java,python,js" />
 </p>
 
-**Databases**
+**Backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
+  <img src="https://skillicons.dev/icons?i=spring,nodejs" />
 </p>
 
-**Tools & Infrastructure**
+**Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,idea" />
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
+</p>
+
+**Bancos de dados**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+</p>
+
+**Testes e ferramentas**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=jest,git,github,docker,linux,vscode,idea" />
 </p>
 
 ---
 
-### `03 // GITHUB ANALYTICS`
+## GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Alexandre-barbosa1&show_icons=true&theme=chartreuse-dark&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Alexandre-barbosa1&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alexandre-barbosa1&layout=compact&theme=chartreuse-dark&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alexandre-barbosa1&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-### `04 // CONNECT`
+## GitHub Activity
+
+<!-- BEGIN ACTIVITY-GRAPH -->
+<!-- END ACTIVITY-GRAPH -->
+
+---
+
+## Contato
 
 <div align="center">
 
 <a href="https://github.com/Alexandre-barbosa1">
-  <img src="https://img.shields.io/badge/GitHub-00ff41?style=for-the-badge&logo=github&logoColor=black" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
----
-
 <div align="center">
 
-```bash
-[✓] Profile loaded successfully.
-[✓] System status: ONLINE
-```
-
-**`Building. Learning. Exploring.`**
+**Sempre aprendendo e construindo.**
 
 </div>
