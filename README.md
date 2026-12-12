@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Alexandre Barbosa
@@ -75,8 +74,11 @@ Estou sempre buscando aprender novas tecnologias e aprofundar meus conhecimentos
 
 ## GitHub Activity
 
-<!-- BEGIN ACTIVITY-GRAPH -->
-<!-- END ACTIVITY-GRAPH -->
+<div align="center">
+
+<img alt="contribution-fx" src="https://raw.githubusercontent.com/Alexandre-barbosa1/Alexandre-barbosa1/output/contribution-fx-dark.svg" />
+
+</div>
 
 ---
 
