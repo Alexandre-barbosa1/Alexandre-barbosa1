@@ -12,9 +12,6 @@ Desenvolvimento de software, arquitetura de sistemas, infraestrutura e seguranç
 </div>
 
 ---
-
-## GitHub Activity
-
 <div align="center">
 
 <img alt="contribution-fx" src="https://raw.githubusercontent.com/Alexandre-barbosa1/Alexandre-barbosa1/output/contribution-fx-dark.svg" />
