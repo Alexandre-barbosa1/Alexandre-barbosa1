@@ -1,37 +1,92 @@
+
 <div align="center">
 
-# Olá, eu sou Alexandre Barbosa 👋
+# `>_ Alexandre Barbosa`
 
-### Estudante de Sistemas de Informação (IFS) 🖥️📚 | Dev em formação
+### `Initializing developer profile...`
 
-Curioso por tecnologia, gosto de entender o "porquê" das coisas e estou sempre construindo algo novo.
+**Estudante de Sistemas de Informação | IFS**
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alexandrebarbosa._/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandre-barbosa-5a09b1334/)
+Explorando o universo da tecnologia, da arquitetura de sistemas à infraestrutura e segurança.
+
+![Profile Views](https://komarev.com/ghpvc/?username=Alexandre-barbosa1&color=00ff41&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-### 🚀 Tecnologias que eu uso
+### `01 // ABOUT ME`
+
+```bash
+$ whoami
+Alexandre Barbosa
+$ cat interests.txt
+- Backend Development
+- Software Architecture
+- Distributed Systems
+- Infrastructure & Cybersecurity
+- Databases
+```
+
+Atualmente, estudo Sistemas de Informação no Instituto Federal de Sergipe (IFS), buscando compreender como sistemas são projetados, construídos, conectados e protegidos.
+
+Gosto de explorar conceitos além do código: infraestrutura, comunicação entre sistemas, arquitetura e engenharia de software.
+
+---
+
+### `02 // TECH STACK`
+
+**Languages & Backend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,js" />
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
+</p>
+
+**Tools & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,idea" />
+</p>
+
+---
+
+### `03 // GITHUB ANALYTICS`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Alexandre-barbosa1&show_icons=true&theme=chartreuse-dark&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alexandre-barbosa1&layout=compact&theme=chartreuse-dark&hide_border=true" />
 
 </div>
 
 ---
-💡 Aberto a projetos, trocas de conhecimento e boas conversas sobre tecnologia.
+
+### `04 // CONNECT`
+
+<div align="center">
+
+<a href="https://github.com/Alexandre-barbosa1">
+  <img src="https://img.shields.io/badge/GitHub-00ff41?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+```bash
+[✓] Profile loaded successfully.
+[✓] System status: ONLINE
+```
+
+**`Building. Learning. Exploring.`**
 
 </div>
