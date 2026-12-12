@@ -7,6 +7,9 @@
 
 Desenvolvimento de software, arquitetura de sistemas, infraestrutura e segurança.
 
+[![GitHub](https://img.shields.io/badge/GitHub-Alexandre--barbosa1-181717?style=flat-square&logo=github)](https://github.com/Alexandre-barbosa1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexandre%20Barbosa-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/alexandrebarbosa01/)
+
 </div>
 
 ---
@@ -76,16 +79,6 @@ Estou sempre buscando aprender novas tecnologias e aprofundar meus conhecimentos
 <!-- END ACTIVITY-GRAPH -->
 
 ---
-
-## Contato
-
-<div align="center">
-
-<a href="https://github.com/Alexandre-barbosa1">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
 
 <div align="center">
 
